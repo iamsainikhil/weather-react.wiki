@@ -11,9 +11,9 @@
   - Cities _(by name, using auto-complete or by geographic coordinates)_
   - Reverse Geocoding _(using provided latitude and longitude)_
 
-- **[IP API](https://ip-api.com/)**
+- **[IP API](https://ipapi.co/)**
 
-  IP API provides reliable IP Geolocation data with lot of customization options for receiving only the required data in the API response. For free account, there is a limit of `45` _requests/minute_ and cannot be used for _commercial purpose_.
+  IP API provides reliable IP Geolocation data. For free account, there is a limit of `30000` _requests/month_ and cannot be used for _commercial purpose_.
 
 ### 3rd-party Libraries
 
