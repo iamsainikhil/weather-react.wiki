@@ -4,12 +4,16 @@
 
   Dark Sky API provides current, timely _(24hrs)_, hourly _(168hrs)_, and 7-day forecast. For free account, there is a limit of `1000` _calls/day_.
 
-- **[Teleport](https://developers.teleport.org/api/)**
+- **[Algolia Places](https://community.algolia.com/places/pricing.html)**
 
-  Teleport API provides information about:
+  Algolia Places API provides information about:
 
   - Cities _(by name, using auto-complete or by geographic coordinates)_
-  - Urban Areas _(a.k.a. Teleport Cities) - our income, living costs & quality of life data in 264+ most creative cities in the world_
+  - Reverse Geocoding _(using provided latitude and longitude)_
+
+- **[IP API](https://ip-api.com/)**
+
+  IP API provides reliable IP Geolocation data with lot of customization options for receiving only the required data in the API response. For free account, there is a limit of `45` _requests/minute_ and cannot be used for _commercial purpose_.
 
 ### 3rd-party Libraries
 
